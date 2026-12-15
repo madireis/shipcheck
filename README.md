@@ -32,7 +32,7 @@
   <a href="#all-15-vibe-app-security-rules"><strong>15 Security Rules</strong></a> ·
   <a href="#native-rust-mcp-server"><strong>Rust MCP Server</strong></a> ·
   <a href="#benchmarks"><strong>Benchmarks</strong></a> ·
-  <a href="site/index.html"><strong>Website</strong></a>
+  <a href="https://madireis.github.io/shipcheck/"><strong>Website</strong></a>
 </p>
 
 <picture>
@@ -61,7 +61,7 @@ Legacy enterprise SAST scanners were built for 2018 Java monoliths—they requir
 
 ```bash
 # Build & install locally (compiles in ~2s with 0 crates.io downloads!)
-cargo install --path .
+cargo install --git https://github.com/madireis/shipcheck
 
 # Scan any repo and get a 0-100 Ship Score dashboard
 shipcheck scan .

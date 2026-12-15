@@ -18,7 +18,7 @@
 </div>
 
 ```bash
-cargo install --path .
+cargo install --git https://github.com/madireis/shipcheck
 shipcheck scan .
 ```
 
