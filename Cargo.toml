@@ -1,0 +1,18 @@
+[package]
+name = "shipcheck"
+version = "1.0.0"
+edition = "2024"
+description = "Zero-dependency blazing-fast Rust pre-ship security scanner & MCP server built specifically for vibe-coded Next.js, Supabase, Firebase, Stripe, and FastAPI apps."
+license = "MIT"
+repository = "https://github.com/madireis/shipcheck"
+homepage = "https://madireis.github.io/shipcheck/"
+keywords = ["security", "scanner", "rust", "mcp", "supabase"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

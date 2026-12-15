@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="310" viewBox="0 0 860 310" fill="none" role="img" aria-label="shipcheck — native Rust pre-ship security scanner (0 external crates)">
+  <style>
+    text {
+      font-family: "JetBrains Mono", "Cascadia Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 14px;
+    }
+    .cursor {
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+    
+      .l0 { opacity: 0; animation: show-l0 8.6s linear infinite; }
+      @keyframes show-l0 {
+        0%, 2.33% { opacity: 0; }
+        3.53%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l1 { opacity: 0; animation: show-l1 8.6s linear infinite; }
+      @keyframes show-l1 {
+        0%, 10.47% { opacity: 0; }
+        11.67%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l2 { opacity: 0; animation: show-l2 8.6s linear infinite; }
+      @keyframes show-l2 {
+        0%, 17.44% { opacity: 0; }
+        18.64%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l3 { opacity: 0; animation: show-l3 8.6s linear infinite; }
+      @keyframes show-l3 {
+        0%, 24.42% { opacity: 0; }
+        25.62%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l4 { opacity: 0; animation: show-l4 8.6s linear infinite; }
+      @keyframes show-l4 {
+        0%, 31.40% { opacity: 0; }
+        32.60%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l5 { opacity: 0; animation: show-l5 8.6s linear infinite; }
+      @keyframes show-l5 {
+        0%, 38.37% { opacity: 0; }
+        39.57%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l6 { opacity: 0; animation: show-l6 8.6s linear infinite; }
+      @keyframes show-l6 {
+        0%, 45.35% { opacity: 0; }
+        46.55%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      .l7 { opacity: 0; animation: show-l7 8.6s linear infinite; }
+      @keyframes show-l7 {
+        0%, 55.81% { opacity: 0; }
+        57.01%, 94% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+  </style>
+  <rect x="0.5" y="0.5" width="859" height="309" rx="14" fill="#0b101b" stroke="#1e293b" />
+  <path d="M1 14C1 6.82 6.82 1 14 1H846C853.18 1 859 6.82 859 14V40H1V14Z" fill="#111827" />
+  <line x1="1" y1="40.5" x2="859" y2="40.5" stroke="#1e293b" />
+  <circle cx="24" cy="20" r="6" fill="#ef4444" />
+  <circle cx="44" cy="20" r="6" fill="#f59e0b" />
+  <circle cx="64" cy="20" r="6" fill="#22c55e" />
+  <text x="430" y="25" text-anchor="middle" fill="#94a3b8" font-size="12.5">shipcheck — native Rust pre-ship security scanner (0 external crates)</text>
+  <g class="l0"><text x="26" y="78" fill="#34d399" font-weight="700">$</text><text x="44" y="78" fill="#f8fafc" font-weight="600">shipcheck scan ./my-vibe-saas</text></g>
+  <g class="l1"><text x="26" y="104" fill="#38bdf8">  Scanned 60 files in 6.39 ms · Ship Score: 0/100 (DO NOT SHIP)</text></g>
+  <g class="l2"><text x="26" y="130" fill="#f87171">  [CRITICAL] SHIP-001 src/lib-client.ts:1       — NEXT_PUBLIC_SUPABASE_SERVICE_ROLE_KEY</text></g>
+  <g class="l3"><text x="26" y="156" fill="#f87171">  [CRITICAL] SHIP-003 supabase/001_orders.sql:1 — Table created without Row Level Security</text></g>
+  <g class="l4"><text x="26" y="182" fill="#f87171">  [CRITICAL] SHIP-004 firestore.rules:2         — allow read, write: if true</text></g>
+  <g class="l5"><text x="26" y="208" fill="#f87171">  [CRITICAL] SHIP-005 api/stripe-webhook.ts:1   — Missing constructEvent signature check</text></g>
+  <g class="l6"><text x="26" y="234" fill="#f87171">  [CRITICAL] SHIP-015 package.json:4            — Slopsquatted package: stripe-webhook-verify</text></g>
+  <g class="l7"><text x="26" y="260" fill="#34d399">  -&gt; Run via `shipcheck mcp` so Claude Code / Codex patches all findings automatically.</text></g>
+  <rect class="cursor" x="26" y="273" width="9" height="16" rx="2" fill="#34d399" />
+</svg>

@@ -1,0 +1,8 @@
+---
+description: Zero-dependency Rust pre-ship security scanner & MCP server built for vibe-coded apps.
+alwaysApply: false
+---
+
+# shipcheck
+
+Follow the instructions in `skills/shipcheck/SKILL.md` when working with shipcheck tasks.

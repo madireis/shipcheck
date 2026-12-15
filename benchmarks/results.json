@@ -1,0 +1,16 @@
+{
+  "measuredAt": "2026-12-15",
+  "platform": "win32/x64",
+  "externalCrates": 0,
+  "releaseBinaryKb": 392.5,
+  "rulesCount": 15,
+  "fixtureFiles": 60,
+  "medianScanMs": 6.39,
+  "fixtureShipScore": 0,
+  "findingsDetected": 7,
+  "counts": {
+    "critical": 5,
+    "high": 1,
+    "medium": 1
+  }
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShipCheck — Zero-Crate Rust Pre-Ship Security Scanner for Vibe-Coded Apps</title>
+  <style>
+    :root { --bg:#090d16; --surface:#111827; --border:rgba(148,163,184,0.16); --text:#f8fafc; --muted:#94a3b8; --accent:#f59e0b; --green:#34d399; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font-family:Inter,system-ui,sans-serif; line-height:1.6; }
+    .wrap { max-width:1040px; margin:0 auto; padding:0 24px 64px; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:22px 0; border-bottom:1px solid var(--border); }
+    header img { height:40px; }
+    .btn { background:var(--accent); color:#1c1917; font-weight:800; padding:10px 18px; border-radius:10px; text-decoration:none; font-size:14px; }
+    .hero { text-align:center; padding:56px 0 32px; }
+    h1 { font-size:clamp(34px,5.2vw,58px); font-weight:800; letter-spacing:-0.04em; line-height:1.08; }
+    .hero p { color:var(--muted); max-width:670px; margin:16px auto 28px; font-size:18px; }
+    .cmd { display:inline-block; background:var(--surface); border:1px solid var(--border); padding:14px 24px; border-radius:12px; font-family:monospace; color:var(--green); font-size:15px; }
+    .frame { margin:32px 0; border-radius:16px; overflow:hidden; border:1px solid var(--border); }
+    .frame img { width:100%; display:block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="../assets/logo-dark.svg" alt="ShipCheck" />
+      <a class="btn" href="https://github.com/madireis/shipcheck">Star on GitHub</a>
+    </header>
+    <section class="hero">
+      <h1>Pre-ship security for vibe-coded apps.<br />In 6.39 milliseconds.</h1>
+      <p>Zero-dependency Rust binary + native MCP server catching missing Supabase RLS, leaked NEXT_PUBLIC_ secrets, open Firestore rules, and unverified Stripe webhooks.</p>
+      <div class="cmd">$ shipcheck scan .</div>
+      <div class="frame"><img src="../assets/hero-dark.png" alt="ShipCheck Hero" /></div>
+      <div class="frame"><img src="../assets/terminal-demo.svg" alt="ShipCheck Terminal Demo" /></div>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "shipcheck",
+  "version": "1.0.0",
+  "description": "Zero-dependency Rust pre-ship security scanner & MCP server built for vibe-coded apps.",
+  "repository": "https://github.com/madireis/shipcheck",
+  "license": "MIT",
+  "skills": [
+    "./skills/shipcheck"
+  ]
+}

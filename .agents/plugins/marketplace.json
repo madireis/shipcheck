@@ -1,0 +1,17 @@
+{
+  "name": "shipcheck",
+  "owner": {
+    "name": "madireis",
+    "url": "https://github.com/madireis"
+  },
+  "plugins": [
+    {
+      "name": "shipcheck",
+      "description": "Zero-dependency Rust pre-ship security scanner & MCP server built for vibe-coded apps.",
+      "source": "./",
+      "skills": [
+        "./skills/shipcheck"
+      ]
+    }
+  ]
+}
