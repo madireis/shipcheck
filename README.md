@@ -152,6 +152,17 @@ Reproduce locally after `cargo build --release` via `node benchmarks/run-bench.m
 * **Parallel multi-core Rust scanning** across a 60-file Next.js + Supabase + Firebase + FastAPI fixture app in milliseconds
 * **Stripped standalone native binary** with zero runtime dependencies or network calls
 
+## Try on Glama
+
+You can inspect [ShipCheck on Glama](https://glama.ai/mcp/servers/@madireis/shipcheck) before installing locally to:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
+<a href="https://glama.ai/mcp/servers/@madireis/shipcheck">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@madireis/shipcheck/badge" alt="ShipCheck MCP server" />
+</a>
+
 ## License
 
 [MIT](LICENSE)

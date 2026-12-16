@@ -4,3 +4,5 @@ assets/** linguist-vendored
 examples/** linguist-documentation
 benchmarks/results.json linguist-generated
 index.html linguist-documentation
+Dockerfile linguist-vendored
+glama.json linguist-documentation
